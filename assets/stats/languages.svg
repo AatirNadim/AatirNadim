@@ -6,10 +6,10 @@
   <text x="24" y="34" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12px" font-weight="700">LANGUAGE MIX / ALL ACCESSIBLE REPOSITORIES</text>
   <rect x="24" y="55" width="186" height="10" fill="#44aab5"/>
   <rect x="210" y="55" width="174" height="10" fill="#3074a2"/>
-  <rect x="384" y="55" width="160" height="10" fill="#80509b"/>
-  <rect x="544" y="55" width="35" height="10" fill="#de5b99"/>
-  <rect x="579" y="55" width="29" height="10" fill="#44aa82"/>
-  <rect x="608" y="55" width="88" height="10" fill="#44aab5"/>
+  <rect x="384" y="55" width="159" height="10" fill="#80509b"/>
+  <rect x="543" y="55" width="35" height="10" fill="#de5b99"/>
+  <rect x="578" y="55" width="29" height="10" fill="#44aa82"/>
+  <rect x="607" y="55" width="88" height="10" fill="#44aab5"/>
   <circle cx="29" cy="93" r="5" fill="#44aab5"/>
   <text x="42" y="98" fill="#e5e8f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13px" font-weight="700">JavaScript</text>
   <text x="42" y="118" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">27.6%</text>
