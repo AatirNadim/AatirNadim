@@ -12,7 +12,7 @@
   <rect x="607" y="55" width="89" height="10" fill="#44aab5"/>
   <circle cx="29" cy="93" r="5" fill="#44aab5"/>
   <text x="42" y="98" fill="#e5e8f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13px" font-weight="700">JavaScript</text>
-  <text x="42" y="118" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">27.6%</text>
+  <text x="42" y="118" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">27.7%</text>
   <circle cx="253" cy="93" r="5" fill="#3074a2"/>
   <text x="266" y="98" fill="#e5e8f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13px" font-weight="700">TypeScript</text>
   <text x="266" y="118" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">25.9%</text>
@@ -21,7 +21,7 @@
   <text x="490" y="118" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">23.7%</text>
   <circle cx="29" cy="151" r="5" fill="#de5b99"/>
   <text x="42" y="156" fill="#e5e8f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13px" font-weight="700">Python</text>
-  <text x="42" y="176" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">5.3%</text>
+  <text x="42" y="176" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">5.2%</text>
   <circle cx="253" cy="151" r="5" fill="#44aa82"/>
   <text x="266" y="156" fill="#e5e8f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13px" font-weight="700">C++</text>
   <text x="266" y="176" fill="#9ba8c6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11px" font-weight="400">4.3%</text>
