@@ -37,9 +37,9 @@ I’m a software engineer with experience taking end-to-end fintech features fro
 <!-- recent-projects:start -->
 | Project | What it does | Stack | Stars |
 |:--|:--|:--|--:|
+| [aikame](https://github.com/AatirNadim/aikame) | A cli-based local RAG application. | Python | 0 |
 | [getMe](https://github.com/AatirNadim/getMe) | persistent, embeddable key-value store written in golang | Go | 0 |
 | [kwingineko](https://github.com/AatirNadim/kwingineko) | stuff about some stuff about me | JavaScript | 0 |
-| [plan-parse](https://github.com/AatirNadim/plan-parse) | plan. view. apply. its that simple. | JavaScript | 0 |
 <!-- recent-projects:end -->
 
 ## Engineering footprint
@@ -47,14 +47,14 @@ I’m a software engineer with experience taking end-to-end fintech features fro
 These cards are generated from GitHub data. Repository and language totals include your owned private repositories; only aggregate values are published. Project names below are fetched from public repositories only.
 
 <p align="center">
-  <img src="assets/stats/overview.svg?v=202612071728" alt="GitHub activity overview: yearly contributions, repositories, stars, and followers" width="100%" />
+  <img src="assets/stats/overview.svg?v=202612081705" alt="GitHub activity overview: yearly contributions, repositories, stars, and followers" width="100%" />
   <br />
-  <img src="assets/stats/activity.svg?v=202612071728" alt="Contribution activity heatmap for the past year" width="100%" />
+  <img src="assets/stats/activity.svg?v=202612081705" alt="Contribution activity heatmap for the past year" width="100%" />
   <br />
-  <img src="assets/stats/languages.svg?v=202612071728" alt="Programming language distribution across accessible repositories" width="100%" />
+  <img src="assets/stats/languages.svg?v=202612081705" alt="Programming language distribution across accessible repositories" width="100%" />
 </p>
 
-<!-- stats-updated:start -->_Stats last synced: 2026-12-07 17:28 UTC._<!-- stats-updated:end -->
+<!-- stats-updated:start -->_Stats last synced: 2026-12-08 17:05 UTC._<!-- stats-updated:end -->
 
 ## Toolbox
 
